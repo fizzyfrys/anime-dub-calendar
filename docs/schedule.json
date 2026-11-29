@@ -1,9 +1,17 @@
 {
-  "generatedAt": "2026-11-28T17:56:51.746Z",
-  "lastUpdated": "November 27, 2026",
-  "showCount": 40,
-  "eventCount": 527,
+  "generatedAt": "2026-11-29T18:31:15.736Z",
+  "lastUpdated": "November 29, 2026",
+  "showCount": 41,
+  "eventCount": 539,
   "shows": [
+    {
+      "title": "Bleach: Thousand-Year Blood War - The Calamity",
+      "day": "Monday",
+      "currentEp": 9,
+      "totalEp": 10,
+      "suspended": false,
+      "resumeDate": null
+    },
     {
       "title": "PSYREN",
       "day": "Monday",
@@ -191,7 +199,7 @@
     {
       "title": "#I'm Looking For a Zombie",
       "day": "Saturday",
-      "currentEp": 7,
+      "currentEp": 8,
       "totalEp": 12,
       "suspended": false,
       "resumeDate": null
@@ -207,23 +215,23 @@
     {
       "title": "Black Clover Season 2",
       "day": "Saturday",
-      "currentEp": 6,
+      "currentEp": 7,
       "totalEp": null,
       "suspended": false,
       "resumeDate": null
     },
     {
-      "title": "Bleach: Thousand-Year Blood War - The Calamity",
+      "title": "Hands Off: Sawaranaide Koteashi-kun",
       "day": "Saturday",
-      "currentEp": 9,
-      "totalEp": 10,
+      "currentEp": 1,
+      "totalEp": 12,
       "suspended": false,
       "resumeDate": null
     },
     {
       "title": "HORROR COLLECTOR",
       "day": "Saturday",
-      "currentEp": 5,
+      "currentEp": 6,
       "totalEp": 12,
       "suspended": false,
       "resumeDate": null
@@ -231,7 +239,7 @@
     {
       "title": "Magical Explorer",
       "day": "Saturday",
-      "currentEp": 9,
+      "currentEp": 10,
       "totalEp": 13,
       "suspended": false,
       "resumeDate": null
@@ -239,7 +247,7 @@
     {
       "title": "Ranma 1/2 Season 3",
       "day": "Saturday",
-      "currentEp": 8,
+      "currentEp": 9,
       "totalEp": null,
       "suspended": false,
       "resumeDate": null
@@ -247,7 +255,7 @@
     {
       "title": "Rilakkuma",
       "day": "Saturday",
-      "currentEp": 33,
+      "currentEp": 34,
       "totalEp": null,
       "suspended": false,
       "resumeDate": null
@@ -255,7 +263,7 @@
     {
       "title": "The Seven Knights of the Marronnier Kingdom",
       "day": "Saturday",
-      "currentEp": 8,
+      "currentEp": 9,
       "totalEp": 20,
       "suspended": false,
       "resumeDate": null
@@ -279,7 +287,7 @@
     {
       "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
       "day": "Sunday",
-      "currentEp": 7,
+      "currentEp": 8,
       "totalEp": 12,
       "suspended": false,
       "resumeDate": null
@@ -287,7 +295,7 @@
     {
       "title": "Blue Box Season 2",
       "day": "Sunday",
-      "currentEp": 7,
+      "currentEp": 8,
       "totalEp": 12,
       "suspended": false,
       "resumeDate": null
@@ -303,7 +311,7 @@
     {
       "title": "Overgeared",
       "day": "Sunday",
-      "currentEp": 9,
+      "currentEp": 10,
       "totalEp": 12,
       "suspended": false,
       "resumeDate": null
@@ -311,7 +319,7 @@
     {
       "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "day": "Sunday",
-      "currentEp": 8,
+      "currentEp": 9,
       "totalEp": 13,
       "suspended": false,
       "resumeDate": null
@@ -319,52 +327,11 @@
     {
       "title": "TANK CHAIR",
       "day": "Sunday",
-      "currentEp": 8,
+      "currentEp": 9,
       "totalEp": 12,
       "suspended": false,
       "resumeDate": null
     }
   ],
-  "releases": [
-    {
-      "title": "HORROR COLLECTOR",
-      "episodeNumber": 5,
-      "startsAt": "2026-11-21T18:15:00.000Z"
-    },
-    {
-      "title": "Blue Box Season 2",
-      "episodeNumber": 7,
-      "startsAt": "2026-11-22T08:00:00.000Z"
-    },
-    {
-      "title": "Ao Ashi Season 2",
-      "episodeNumber": 6,
-      "startsAt": "2026-11-22T10:00:00.000Z"
-    },
-    {
-      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "episodeNumber": 8,
-      "startsAt": "2026-11-22T14:00:00.000Z"
-    },
-    {
-      "title": "TANK CHAIR",
-      "episodeNumber": 8,
-      "startsAt": "2026-11-22T14:30:00.000Z"
-    },
-    {
-      "title": "Full Clearing Another World under a Goddess with Zero Believers",
-      "episodeNumber": 5,
-      "startsAt": "2026-11-22T14:31:00.000Z"
-    },
-    {
-      "title": "Overgeared",
-      "episodeNumber": 9,
-      "startsAt": "2026-11-22T14:31:00.000Z"
-    },
-    {
-      "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
-      "episodeNumber": 7,
-      "startsAt": "2026-11-22T15:01:00.000Z"
-    }
-  ]
+  "releases": []
 }
