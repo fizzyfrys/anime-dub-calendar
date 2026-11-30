@@ -1,17 +1,9 @@
 {
-  "generatedAt": "2026-11-29T18:31:15.736Z",
-  "lastUpdated": "November 29, 2026",
-  "showCount": 41,
-  "eventCount": 539,
+  "generatedAt": "2026-11-30T23:07:45.867Z",
+  "lastUpdated": "November 30, 2026",
+  "showCount": 40,
+  "eventCount": 530,
   "shows": [
-    {
-      "title": "Bleach: Thousand-Year Blood War - The Calamity",
-      "day": "Monday",
-      "currentEp": 9,
-      "totalEp": 10,
-      "suspended": false,
-      "resumeDate": null
-    },
     {
       "title": "PSYREN",
       "day": "Monday",
