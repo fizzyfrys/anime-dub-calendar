@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T23:07:45.867Z",
-  "lastUpdated": "November 30, 2026",
+  "generatedAt": "2026-12-02T07:34:03.994Z",
+  "lastUpdated": "December 1, 2026",
   "showCount": 40,
-  "eventCount": 530,
+  "eventCount": 531,
   "shows": [
     {
       "title": "PSYREN",
@@ -15,7 +15,7 @@
     {
       "title": "One Piece",
       "day": "Tuesday",
-      "currentEp": 1161,
+      "currentEp": 1162,
       "totalEp": null,
       "suspended": false,
       "resumeDate": null
@@ -23,7 +23,7 @@
     {
       "title": "The Classroom of a Black Cat and a Witch",
       "day": "Tuesday",
-      "currentEp": 2,
+      "currentEp": 3,
       "totalEp": 24,
       "suspended": false,
       "resumeDate": null
@@ -31,7 +31,7 @@
     {
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
       "day": "Tuesday",
-      "currentEp": 8,
+      "currentEp": 9,
       "totalEp": 12,
       "suspended": false,
       "resumeDate": null
