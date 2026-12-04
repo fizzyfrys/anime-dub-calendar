@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T12:17:22.789Z",
-  "lastUpdated": "December 2, 2026",
+  "generatedAt": "2026-12-04T18:45:02.120Z",
+  "lastUpdated": "December 3, 2026",
   "showCount": 41,
   "eventCount": 533,
   "shows": [
@@ -103,7 +103,7 @@
     {
       "title": "Dragon Ball Super: Beerus",
       "day": "Thursday",
-      "currentEp": 3,
+      "currentEp": 4,
       "totalEp": null,
       "suspended": false,
       "resumeDate": null
@@ -111,7 +111,7 @@
     {
       "title": "FX Fighter Kurumi-chan",
       "day": "Thursday",
-      "currentEp": 9,
+      "currentEp": 10,
       "totalEp": 12,
       "suspended": false,
       "resumeDate": null
@@ -135,7 +135,7 @@
     {
       "title": "The Ramparts of Ice Season 2",
       "day": "Thursday",
-      "currentEp": 9,
+      "currentEp": 10,
       "totalEp": 13,
       "suspended": false,
       "resumeDate": null
@@ -427,13 +427,13 @@
       "startsAt": "2026-12-04T12:01:00.000Z"
     },
     {
-      "title": "Firefly Wedding",
-      "episodeNumber": 6,
-      "startsAt": "2026-12-04T16:00:00.000Z"
-    },
-    {
       "title": "The Apothecary Diaries Season 3",
       "episodeNumber": 7,
+      "startsAt": "2026-12-04T15:00:00.000Z"
+    },
+    {
+      "title": "Firefly Wedding",
+      "episodeNumber": 6,
       "startsAt": "2026-12-04T16:00:00.000Z"
     },
     {
