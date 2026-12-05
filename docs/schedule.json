@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04T18:45:02.120Z",
-  "lastUpdated": "December 3, 2026",
+  "generatedAt": "2026-12-05T18:38:08.791Z",
+  "lastUpdated": "December 4, 2026",
   "showCount": 41,
-  "eventCount": 533,
+  "eventCount": 535,
   "shows": [
     {
       "title": "PSYREN",
@@ -143,7 +143,7 @@
     {
       "title": "Devils' Crest",
       "day": "Friday",
-      "currentEp": 5,
+      "currentEp": 6,
       "totalEp": null,
       "suspended": false,
       "resumeDate": null
@@ -151,7 +151,7 @@
     {
       "title": "Firefly Wedding",
       "day": "Friday",
-      "currentEp": 5,
+      "currentEp": 6,
       "totalEp": 12,
       "suspended": false,
       "resumeDate": null
@@ -159,7 +159,7 @@
     {
       "title": "Jojo's Bizarre Adventure Part 7: STEEL BALL RUN",
       "day": "Friday",
-      "currentEp": 11,
+      "currentEp": 12,
       "totalEp": null,
       "suspended": false,
       "resumeDate": null
@@ -167,7 +167,7 @@
     {
       "title": "The Apothecary Diaries Season 3",
       "day": "Friday",
-      "currentEp": 6,
+      "currentEp": 7,
       "totalEp": 12,
       "suspended": false,
       "resumeDate": null
@@ -175,7 +175,7 @@
     {
       "title": "Tokyo Revengers: War of the Three Titan Arc",
       "day": "Friday",
-      "currentEp": 9,
+      "currentEp": 10,
       "totalEp": 13,
       "suspended": false,
       "resumeDate": null
