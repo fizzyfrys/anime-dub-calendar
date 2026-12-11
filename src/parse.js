@@ -15,6 +15,7 @@ export async function fetchAndParse(localPath = null) {
   if (localPath) {
     const { readFile } = await import('fs/promises');
     html = await readFile(localPath, 'utf8');
+    return parseForumHtml(html);
   } else {
     const res = await fetch(MAL_URL, {
       signal: AbortSignal.timeout(30_000),
@@ -28,7 +29,36 @@ export async function fetchAndParse(localPath = null) {
     html = await res.text();
   }
 
-  return parseForumHtml(html);
+  try {
+    return parseForumHtml(html);
+  } catch (error) {
+    const { readFile } = await import('fs/promises');
+    const cachedPath = new URL('../docs/schedule.json', import.meta.url);
+    try {
+      const cached = JSON.parse(await readFile(cachedPath, 'utf8'));
+      if (!Array.isArray(cached.shows) || cached.shows.length === 0) throw new Error('cached schedule is empty');
+      console.warn(`[anime-dub-cal] MAL schedule unavailable (${error.message}); using cached schedule.`);
+      return {
+        lastUpdated: cached.lastUpdated ?? 'Unknown',
+        lastUpdatedDate: cached.lastUpdated && cached.lastUpdated !== 'Unknown'
+          ? parseCivilDate(cached.lastUpdated)
+          : new Date(0),
+        currentlyStreaming: cached.shows.map(show => ({
+          title: show.title,
+          malUrl: show.malUrl ?? null,
+          currentEp: show.currentEp,
+          totalEp: show.totalEp ?? null,
+          suspended: show.suspended ?? false,
+          resumeDate: show.resumeDate ?? null,
+          day: show.day,
+          platformExcluded: false,
+        })),
+        upcomingSimulDubbed: [],
+      };
+    } catch (fallbackError) {
+      throw error;
+    }
+  }
 }
 
 /**
