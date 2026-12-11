@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T00:36:01.959Z",
+  "generatedAt": "2026-12-11T04:19:54.931Z",
   "lastUpdated": "December 9, 2026",
   "showCount": 41,
-  "eventCount": 538,
+  "eventCount": 535,
   "shows": [
     {
       "title": "PSYREN",
@@ -327,21 +327,6 @@
   ],
   "releases": [
     {
-      "title": "FX Fighter Kurumi-chan",
-      "episodeNumber": 10,
-      "startsAt": "2026-12-03T12:31:00.000Z"
-    },
-    {
-      "title": "The Ramparts of Ice Season 2",
-      "episodeNumber": 10,
-      "startsAt": "2026-12-03T15:30:00.000Z"
-    },
-    {
-      "title": "Dragon Ball Super: Beerus",
-      "episodeNumber": 4,
-      "startsAt": "2026-12-03T16:00:00.000Z"
-    },
-    {
       "title": "Jojo's Bizarre Adventure Part 7: STEEL BALL RUN",
       "episodeNumber": 11,
       "startsAt": "2026-12-04T08:01:00.000Z"
@@ -547,8 +532,18 @@
       "startsAt": "2026-12-10T16:00:00.000Z"
     },
     {
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "episodeNumber": 22,
+      "startsAt": "2026-12-10T16:00:00.000Z"
+    },
+    {
       "title": "The Iceblade Sorcerer Shall Rule the World II",
       "episodeNumber": 7,
+      "startsAt": "2026-12-10T17:00:00.000Z"
+    },
+    {
+      "title": "The Iceblade Sorcerer Shall Rule the World II",
+      "episodeNumber": 8,
       "startsAt": "2026-12-10T17:00:00.000Z"
     },
     {
