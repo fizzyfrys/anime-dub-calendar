@@ -79,6 +79,22 @@ describe('English Dubbed releases', () => {
 });
 
 describe('MAL dates and history', () => {
+  test('finds the main schedule without legacy MAL post IDs or classes', () => {
+    const html = `
+      <article>
+        <div class="post-body">
+          Last Updated: <b>December 10, 2026</b><br>
+          <b>Currently Streaming SimulDubbed Anime</b><br>
+          <ul><li>Thursday<ul>${malShow('Generic Markup Show', 3)}</ul></li></ul>
+        </div>
+      </article>`;
+    expect(parseForumHtml(html).currentlyStreaming[0]).toMatchObject({
+      title: 'Generic Markup Show',
+      currentEp: 3,
+      day: 'Thursday',
+    });
+  });
+
   test('reads the list under each header and separates premiere footnotes', () => {
     const schedule = parseForumHtml(malPage({
       shows: malShow('Sample Season 2', 2, '++') + malShow('Platform Note', 1, ' (OceanVeil)'),

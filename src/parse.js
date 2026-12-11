@@ -66,9 +66,20 @@ export async function fetchAndParse(localPath = null) {
 export function parseForumHtml(html) {
   const root = parseHTML(html);
 
-  // Find the first forum post — the main pinned schedule post
-  const firstPost = root.querySelector('#msg53221626') ||
+  // Find the main post by its content instead of relying on a single legacy
+  // post ID or markup class, both of which MAL has changed before.
+  let firstPost = root.querySelector('#msg53221626') ||
     root.querySelector('.forum-topic-message');
+
+  if (!firstPost) {
+    const candidates = root.querySelectorAll(
+      '[id^="msg"], [data-post-id], .forum_post, .forum-topic, article, section, div'
+    );
+    firstPost = candidates.find(candidate =>
+      candidate.text.includes('Currently Streaming SimulDubbed Anime') &&
+      candidate.text.includes('Episodes:')
+    ) || null;
+  }
 
   if (!firstPost) throw new Error('Could not locate the main forum post in the HTML.');
 
