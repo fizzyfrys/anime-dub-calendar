@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T03:01:56.540Z",
+  "generatedAt": "2026-12-13T01:48:34.437Z",
   "lastUpdated": "December 9, 2026",
   "showCount": 41,
   "eventCount": 535,
@@ -327,36 +327,6 @@
   ],
   "releases": [
     {
-      "title": "Black Clover Season 2",
-      "episodeNumber": 8,
-      "startsAt": "2026-12-05T15:00:00.000Z"
-    },
-    {
-      "title": "#I'm Looking For a Zombie",
-      "episodeNumber": 9,
-      "startsAt": "2026-12-05T15:00:00.000Z"
-    },
-    {
-      "title": "The Seven Knights of the Marronnier Kingdom",
-      "episodeNumber": 10,
-      "startsAt": "2026-12-05T15:00:00.000Z"
-    },
-    {
-      "title": "Magical Explorer",
-      "episodeNumber": 11,
-      "startsAt": "2026-12-05T16:30:00.000Z"
-    },
-    {
-      "title": "Ranma 1/2 Season 3",
-      "episodeNumber": 10,
-      "startsAt": "2026-12-05T17:00:00.000Z"
-    },
-    {
-      "title": "HORROR COLLECTOR",
-      "episodeNumber": 7,
-      "startsAt": "2026-12-05T17:15:00.000Z"
-    },
-    {
       "title": "Blue Box Season 2",
       "episodeNumber": 9,
       "startsAt": "2026-12-06T08:00:00.000Z"
@@ -527,8 +497,18 @@
       "startsAt": "2026-12-11T15:00:00.000Z"
     },
     {
+      "title": "The Apothecary Diaries Season 3",
+      "episodeNumber": 9,
+      "startsAt": "2026-12-11T15:10:00.000Z"
+    },
+    {
       "title": "Firefly Wedding",
       "episodeNumber": 7,
+      "startsAt": "2026-12-11T16:00:00.000Z"
+    },
+    {
+      "title": "Firefly Wedding",
+      "episodeNumber": 8,
       "startsAt": "2026-12-11T16:00:00.000Z"
     },
     {
