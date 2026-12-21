@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:33:19.318Z",
+  "generatedAt": "2026-12-21T19:40:10.118Z",
   "lastUpdated": "December 9, 2026",
   "showCount": 41,
   "eventCount": 540,
@@ -326,11 +326,6 @@
     }
   ],
   "releases": [
-    {
-      "title": "PSYREN",
-      "episodeNumber": 7,
-      "startsAt": "2026-12-14T14:30:00.000Z"
-    },
     {
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
       "episodeNumber": 11,
