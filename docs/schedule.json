@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T17:42:29.471Z",
+  "generatedAt": "2027-01-01T17:56:27.484Z",
   "lastUpdated": "December 9, 2026",
-  "showCount": 44,
-  "eventCount": 552,
+  "showCount": 45,
+  "eventCount": 553,
   "shows": [
     {
       "title": "PSYREN",
@@ -327,16 +327,6 @@
   ],
   "releases": [
     {
-      "title": "Devils' Crest",
-      "episodeNumber": 9,
-      "startsAt": "2026-12-25T12:01:00.000Z"
-    },
-    {
-      "title": "Tokyo Revengers: War of the Three Titan Arc",
-      "episodeNumber": 13,
-      "startsAt": "2026-12-25T17:00:00.000Z"
-    },
-    {
       "title": "Rilakkuma",
       "episodeNumber": 38,
       "startsAt": "2026-12-26T02:00:00.000Z"
@@ -435,6 +425,11 @@
       "title": "Reincarnated as a Sword Season 2",
       "episodeNumber": 11,
       "startsAt": "2026-12-30T17:00:00.000Z"
+    },
+    {
+      "title": "The Fledgling Demon Lord's Starter Shop",
+      "episodeNumber": 1,
+      "startsAt": "2026-12-31T14:31:00.000Z"
     },
     {
       "title": "Dragon Ball Super: Beerus",
